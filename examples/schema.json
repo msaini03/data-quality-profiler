@@ -1,0 +1,11 @@
+{
+  "columns": {
+    "item_id": {"type": "string", "required": true},
+    "quantity": {"type": "integer", "required": true},
+    "unit_price": {"type": "decimal", "required": true},
+    "record_date": {"type": "date", "required": true},
+    "active": {"type": "boolean", "required": false},
+    "category": {"type": "enum", "required": true, "values": ["A", "B"]}
+  },
+  "unique_key": ["item_id"]
+}
